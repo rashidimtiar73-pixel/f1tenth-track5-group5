@@ -1,0 +1,28 @@
+Running TEST 1 (10-Lap Stability) with /home/user/.gemini/antigravity/scratch/f1tenth_track5_project/config/track5_pid_test1.yaml
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1797267328.758841114] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1797267328.760109794] [rosbag2_storage]: Opened database '/home/user/.gemini/antigravity/scratch/f1tenth_track5_project/rosbags/track5_test1_10laps_20261215_015528/track5_test1_10laps_20261215_015528_0.db3' for READ_WRITE.
+[INFO] [1797267328.760842482] [rosbag2_recorder]: Listening for topics...
+[INFO] [1797267328.761549194] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1797267328.809367488] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1797267328.810343654] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/lidar'
+[INFO] [1797267328.810929483] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/ips'
+[INFO] [1797267328.811398388] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/imu'
+[INFO] [1797267328.811460660] [rosbag2_recorder]: Recording...
+[INFO] [1797267329.102165383] [pid_controller_node]: Loop closed: 0 tail point(s) trimmed, 12 bridge point(s) inserted over a gap of 1.30 m in "straight" mode (bridge curvature 0.00 1/m, tail 0.41 1/m, joint kink 3°). Final path: 398 points.
+[INFO] [1797267329.108518595] [pid_controller_node]: Trajectory loaded from CSV: 398 points (/home/user/.gemini/antigravity/scratch/f1tenth_track5_project/waypoints/smoothed_path.csv)
+[INFO] [1797267329.113952644] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/steering_command'
+[INFO] [1797267329.114736359] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/throttle_command'
+[INFO] [1797267357.610034449] [pid_controller_node]: 🏁 Lap 1 completed | time: 28.450 s
+[INFO] [1797267385.909257653] [pid_controller_node]: 🏁 Lap 2 completed | time: 28.300 s  ⭐ best time
+[INFO] [1797267414.209723266] [pid_controller_node]: 🏁 Lap 3 completed | time: 28.300 s
+[INFO] [1797267442.709749597] [pid_controller_node]: 🏁 Lap 4 completed | time: 28.500 s
+[INFO] [1797267471.209433835] [pid_controller_node]: 🏁 Lap 5 completed | time: 28.500 s
+[INFO] [1797267499.409712553] [pid_controller_node]: 🏁 Lap 6 completed | time: 28.200 s  ⭐ best time
+[INFO] [1797267527.709301109] [pid_controller_node]: 🏁 Lap 7 completed | time: 28.300 s
+[INFO] [1797267556.009467456] [pid_controller_node]: 🏁 Lap 8 completed | time: 28.300 s
+[INFO] [1797267584.159334454] [pid_controller_node]: 🏁 Lap 9 completed | time: 28.150 s  ⭐ best time
+[INFO] [1797267612.409405000] [pid_controller_node]: 🏁 Lap 10 completed | time: 28.250 s
+[INFO] [1797267612.409588524] [pid_controller_node]: 🎉 Completed target 10 laps! Best lap: 28.150 s. Stopping.
+[INFO] [1797267612.647458355] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1797267612.648817759] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1797267612.648872054] [rosbag2_recorder]: Recording stopped

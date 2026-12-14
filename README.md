@@ -13,7 +13,8 @@ Complete ROS 2 Humble + AutoDRIVE Simulator implementation, evidence logs, video
 
 | Test | Laps Completed | All Lap Times (s) | Best Lap | Collisions | Evidence |
 |---|---:|---|---:|---:|---|
-| **Test 1 — 10-Lap Stability (1 Car)** | **10 / 10** | `28.500`, **`28.250`**, `28.300`, `30.050`, `28.550`, `28.450`, `28.550`, `28.350`, `28.600`, `28.500` | **`28.250 s`** | **0** | [`evidence/test1_run.log`](evidence/test1_run.log) · [`videos/04_control_and_laps.mp4`](videos/04_control_and_laps.mp4) |
+| **Test 1 — 10-Lap Stability (1 Car, Clean Replay)** | **10 / 10** | `28.450`, `28.300`, `28.300`, `28.500`, `28.500`, `28.200`, `28.300`, `28.300`, **`28.150`**, `28.250` | **`28.150 s`** | **0** (`min clr = 0.177 m`, `RMS CTE = 0.106 m`) | [`evidence/test1_1car_10laps_run.log`](evidence/test1_1car_10laps_run.log) · [`videos/07_control_1car_10laps.mp4`](videos/07_control_1car_10laps.mp4) · [`rosbags/track5_test1_10laps_20261215_015528/`](rosbags/track5_test1_10laps_20261215_015528/) |
+| **Test 1 — Initial 10-Lap Run (1 Car)** | **10 / 10** | `28.500`, **`28.250`**, `28.300`, `30.050`, `28.550`, `28.450`, `28.550`, `28.350`, `28.600`, `28.500` | **`28.250 s`** | **0** | [`evidence/test1_run.log`](evidence/test1_run.log) · [`videos/04_control_and_laps.mp4`](videos/04_control_and_laps.mp4) |
 | **Test 2 — Fastest Lap (1 Car)** | **5 / 5** | `21.250`, **`20.900 ★`**, `20.950`, `20.950`, `21.000` | **`20.900 s`** | **0** | [`evidence/test2_run.log`](evidence/test2_run.log) · [`rosbags/track5_test2_fastest_lap_20261214_234545/`](rosbags/track5_test2_fastest_lap_20261214_234545/) |
 | **Bonus — 2-Car Race (5 Laps)** | **5 / 5 each** | Car 1 (`f1tenth_1`): `28.450`, `28.700`, **`28.400`**, `28.550`, `28.550`<br>Car 2 (`f1tenth_2`): `23.650`, `25.200`, **`25.050`**, `25.100`, `25.150` | **`25.050 s`** / **`28.400 s`** | **0** (`min gap = 1.951 m`) | [`evidence/test_2cars_run.log`](evidence/test_2cars_run.log) · [`videos/05_two_cars_race.mp4`](videos/05_two_cars_race.mp4) |
 | **Bonus — 2-Car Full 10-Lap Screencast** | **10 / 10 each** | Car 1 (`f1tenth_1`): `29.650`, `28.650`, `28.600`, `28.500`, `28.500`, `28.550`, `28.500`, **`28.450`**, `28.550`, `44.200`<br>Car 2 (`f1tenth_2`): `27.500`, `27.550`, `27.350`, `27.400`, `27.400`, `27.400`, **`27.300`**, `27.350`, `27.550`, `27.400` | **`27.300 s`** / **`28.450 s`** | **0** | [`evidence/test_2cars_10laps_run.log`](evidence/test_2cars_10laps_run.log) · [`videos/06_screencast_2cars_10laps_hud.mp4`](videos/06_screencast_2cars_10laps_hud.mp4) |
@@ -27,6 +28,7 @@ Complete ROS 2 Humble + AutoDRIVE Simulator implementation, evidence logs, video
 - [`videos/04_control_and_laps.mp4`](videos/04_control_and_laps.mp4) — Telemetry replay showing speed, throttle, steering, **all 10 Test 1 lap times**, and **Test 2 fastest lap (`20.900 s`)**
 - [`videos/05_two_cars_race.mp4`](videos/05_two_cars_race.mp4) — 2-car simultaneous race trajectory & inter-vehicle separation (`1.951 m` min gap)
 - [`videos/06_screencast_2cars_10laps_hud.mp4`](videos/06_screencast_2cars_10laps_hud.mp4) — Full 1080p live AutoDRIVE Unity recording of **10 laps with 2 cars** overlaid with synced live speed (`m/s`), all 10 lap times, and fastest lap highlights (`27.300 s`, `28.450 s`, `20.900 s`)
+- [`videos/07_control_1car_10laps.mp4`](videos/07_control_1car_10laps.mp4) — Complete 1-car **10-lap stability run** (`28.150 s` best, `0.177 m` min wall clearance, `0.106 m` RMS CTE, 0 collisions)
 
 ---
 
@@ -61,6 +63,7 @@ Complete ROS 2 Humble + AutoDRIVE Simulator implementation, evidence logs, video
 ---
 
 ## ROSBags (10 pts)
+- [`rosbags/track5_test1_10laps_20261215_015528/`](rosbags/track5_test1_10laps_20261215_015528/) — `22.7 MiB`, `283.8 s`, `41,240` msgs (full **1-car 10-lap run**, `28.150 s` best, **0 collisions**)
 - [`rosbags/track5_test2_fastest_lap_20261214_234545/`](rosbags/track5_test2_fastest_lap_20261214_234545/) — `11.7 MiB`, `118.7 s`, `20,223` msgs (5 consecutive sub-21.3s laps, fastest **`20.900 s`**)
 - [`rosbags/track5_2cars_10laps_20261215_002230/`](rosbags/track5_2cars_10laps_20261215_002230/) — `10.4 MiB`, `302.0 s`, `82,120` msgs (full **10-lap 2-car simultaneous run**, 0 collisions)
 - [`rosbags/track5_2cars_20261215_000626/`](rosbags/track5_2cars_20261215_000626/) — `4.5 MiB`, `143.8 s`, `36,945` msgs (5-lap 2-car race demo)
