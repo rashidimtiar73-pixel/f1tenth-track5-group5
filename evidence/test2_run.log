@@ -1,0 +1,36 @@
+Running TEST 2 (Fastest Lap) with /home/user/.gemini/antigravity/scratch/f1tenth_track5_project/config/track5_pid_test2.yaml
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1797259546.120551182] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1797259546.121501829] [rosbag2_storage]: Opened database '/home/user/.gemini/antigravity/scratch/f1tenth_track5_project/rosbags/track5_test2_fastest_lap_20261214_234545/track5_test2_fastest_lap_20261214_234545_0.db3' for READ_WRITE.
+[INFO] [1797259546.121904483] [rosbag2_recorder]: Listening for topics...
+[INFO] [1797259546.121913269] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1797259546.123158626] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1797259546.123797554] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/lidar'
+[INFO] [1797259546.124232691] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/ips'
+[INFO] [1797259546.124595025] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/imu'
+[INFO] [1797259546.124649481] [rosbag2_recorder]: Recording...
+[INFO] [1797259546.169882502] [pid_controller_node]: Loop closed: 0 tail point(s) trimmed, 12 bridge point(s) inserted over a gap of 1.30 m in "straight" mode (bridge curvature 0.00 1/m, tail 0.41 1/m, joint kink 3°). Final path: 398 points.
+[INFO] [1797259546.175416842] [pid_controller_node]: Trajectory loaded from CSV: 398 points (/home/user/.gemini/antigravity/scratch/f1tenth_track5_project/waypoints/smoothed_path.csv)
+[INFO] [1797259546.225991232] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/steering_command'
+[WARN] [1797259546.226143053] [pid_controller_node]: No transform map -> f1tenth_1: "map" passed to lookupTransform argument target_frame does not exist. . Is sim_tf_broadcaster_node running and the bridge publishing?
+[INFO] [1797259546.226350279] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/throttle_command'
+[INFO] [1797259567.526276996] [pid_controller_node]: 🏁 Lap 1 completed | time: 21.250 s
+[INFO] [1797259588.426395614] [pid_controller_node]: 🏁 Lap 2 completed | time: 20.900 s  ⭐ best time
+[INFO] [1797259609.376445132] [pid_controller_node]: 🏁 Lap 3 completed | time: 20.950 s
+[INFO] [1797259630.326487788] [pid_controller_node]: 🏁 Lap 4 completed | time: 20.950 s
+[INFO] [1797259651.326539203] [pid_controller_node]: 🏁 Lap 5 completed | time: 21.000 s
+Traceback (most recent call last):
+  File "/home/user/autodrive_ws/install/f1tenth_pid_controller/lib/f1tenth_pid_controller/pid_controller_node", line 33, in <module>
+    sys.exit(load_entry_point('f1tenth_pid_controller==1.0.0', 'console_scripts', 'pid_controller_node')())
+  File "/home/user/autodrive_ws/install/f1tenth_pid_controller/lib/python3.10/site-packages/f1tenth_pid_controller/pid_controller_node.py", line 1392, in main
+    rclpy.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+    _shutdown(context=context)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+    return context.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+    self.__context.shutdown()
+rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+[ros2run]: Process exited with failure 1
+[INFO] [1797259664.995552537] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1797259664.996724311] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1797259664.996806456] [rosbag2_recorder]: Recording stopped

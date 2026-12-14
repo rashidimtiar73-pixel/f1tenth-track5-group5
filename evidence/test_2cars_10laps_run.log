@@ -1,0 +1,44 @@
+Running 2-Car 10-Lap Race on Track 5 (Bag: /home/user/.gemini/antigravity/scratch/f1tenth_track5_project/rosbags/track5_2cars_10laps_20261215_002230, Car2: /home/user/.gemini/antigravity/scratch/f1tenth_track5_project/config/track5_pid_car2_10laps.yaml)
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1797261752.488711712] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1797261752.503761287] [rosbag2_storage]: Opened database '/home/user/.gemini/antigravity/scratch/f1tenth_track5_project/rosbags/track5_2cars_10laps_20261215_002230/track5_2cars_10laps_20261215_002230_0.db3' for READ_WRITE.
+[INFO] [1797261752.515255494] [rosbag2_recorder]: Listening for topics...
+[INFO] [1797261752.515268929] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1797261752.694086088] [rosbag2_recorder]: Subscribed to topic '/tf'
+[CAR 1] [INFO] [1797261752.703679620] [pid_controller_node]: Loop closed: 0 tail point(s) trimmed, 12 bridge point(s) inserted over a gap of 1.30 m in "straight" mode (bridge curvature 0.00 1/m, tail 0.41 1/m, joint kink 3°). Final path: 398 points.
+[CAR 2] [INFO] [1797261752.703711283] [pid_controller_car2]: Loop closed: 0 tail point(s) trimmed, 12 bridge point(s) inserted over a gap of 1.30 m in "straight" mode (bridge curvature 0.00 1/m, tail 0.41 1/m, joint kink 3°). Final path: 398 points.
+[CAR 1] [INFO] [1797261752.709564636] [pid_controller_node]: Trajectory loaded from CSV: 398 points (/home/user/.gemini/antigravity/scratch/f1tenth_track5_project/waypoints/smoothed_path.csv)
+[CAR 2] [INFO] [1797261752.710055033] [pid_controller_car2]: Trajectory loaded from CSV: 398 points (/home/user/.gemini/antigravity/scratch/f1tenth_track5_project/waypoints/smoothed_path.csv)
+[INFO] [1797261752.716384774] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_2/throttle_command'
+[INFO] [1797261752.719857730] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_2/ips'
+[INFO] [1797261752.720199425] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_2/steering_command'
+[INFO] [1797261753.067348949] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_2/imu'
+[INFO] [1797261753.067849025] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/throttle_command'
+[INFO] [1797261753.068103933] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/steering_command'
+[INFO] [1797261753.068375275] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/ips'
+[INFO] [1797261753.068637621] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/imu'
+[INFO] [1797261753.068687598] [rosbag2_recorder]: Recording...
+[CAR 2] [INFO] [1797261780.261436522] [pid_controller_car2]: 🏁 Lap 1 completed | time: 27.500 s
+[CAR 1] [INFO] [1797261782.411035298] [pid_controller_node]: 🏁 Lap 1 completed | time: 29.650 s
+[CAR 2] [INFO] [1797261807.810771175] [pid_controller_car2]: 🏁 Lap 2 completed | time: 27.550 s
+[CAR 1] [INFO] [1797261811.060633434] [pid_controller_node]: 🏁 Lap 2 completed | time: 28.650 s  ⭐ best time
+[CAR 2] [INFO] [1797261835.161241166] [pid_controller_car2]: 🏁 Lap 3 completed | time: 27.350 s  ⭐ best time
+[CAR 1] [INFO] [1797261839.660438196] [pid_controller_node]: 🏁 Lap 3 completed | time: 28.600 s  ⭐ best time
+[CAR 2] [INFO] [1797261862.561129012] [pid_controller_car2]: 🏁 Lap 4 completed | time: 27.400 s
+[CAR 1] [INFO] [1797261868.160598580] [pid_controller_node]: 🏁 Lap 4 completed | time: 28.500 s  ⭐ best time
+[CAR 2] [INFO] [1797261889.961231327] [pid_controller_car2]: 🏁 Lap 5 completed | time: 27.400 s
+[CAR 1] [INFO] [1797261896.660835817] [pid_controller_node]: 🏁 Lap 5 completed | time: 28.500 s  ⭐ best time
+[CAR 2] [INFO] [1797261917.361273406] [pid_controller_car2]: 🏁 Lap 6 completed | time: 27.400 s
+[CAR 1] [INFO] [1797261925.210909442] [pid_controller_node]: 🏁 Lap 6 completed | time: 28.550 s
+[CAR 2] [INFO] [1797261944.661108878] [pid_controller_car2]: 🏁 Lap 7 completed | time: 27.300 s  ⭐ best time
+[CAR 1] [INFO] [1797261953.711153013] [pid_controller_node]: 🏁 Lap 7 completed | time: 28.500 s
+[CAR 2] [INFO] [1797261972.010912420] [pid_controller_car2]: 🏁 Lap 8 completed | time: 27.350 s
+[CAR 1] [INFO] [1797261982.160563874] [pid_controller_node]: 🏁 Lap 8 completed | time: 28.450 s  ⭐ best time
+[CAR 2] [INFO] [1797261999.560905172] [pid_controller_car2]: 🏁 Lap 9 completed | time: 27.550 s
+[CAR 1] [INFO] [1797262010.711016756] [pid_controller_node]: 🏁 Lap 9 completed | time: 28.550 s
+[CAR 2] [INFO] [1797262026.960890479] [pid_controller_car2]: 🏁 Lap 10 completed | time: 27.400 s
+[CAR 2] [INFO] [1797262026.961092402] [pid_controller_car2]: 🎉 Completed target 10 laps! Best lap: 27.300 s. Stopping.
+[CAR 1] [INFO] [1797262054.910517545] [pid_controller_node]: 🏁 Lap 10 completed | time: 44.200 s
+[CAR 1] [INFO] [1797262054.911030014] [pid_controller_node]: 🎉 Completed target 10 laps! Best lap: 28.450 s. Stopping.
+[INFO] [1797262055.131207928] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1797262055.132129136] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1797262055.132169537] [rosbag2_recorder]: Recording stopped

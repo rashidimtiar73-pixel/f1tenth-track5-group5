@@ -1,0 +1,26 @@
+Running TEST 1 (10-Lap Stability) with /home/user/.gemini/antigravity/scratch/f1tenth_track5_project/config/track5_pid_test1.yaml
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1797258921.602801330] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1797258921.604908424] [rosbag2_storage]: Opened database '/home/user/.gemini/antigravity/scratch/f1tenth_track5_project/rosbags/track5_test1_10laps_20261214_233520/track5_test1_10laps_20261214_233520_0.db3' for READ_WRITE.
+[INFO] [1797258921.637333380] [rosbag2_recorder]: Listening for topics...
+[INFO] [1797258921.637365410] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1797258921.825707605] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1797258921.881731687] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/lidar'
+[INFO] [1797258921.909621831] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/ips'
+[INFO] [1797258921.910309492] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/imu'
+[INFO] [1797258921.910394016] [rosbag2_recorder]: Recording...
+[INFO] [1797258921.930821010] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/steering_command'
+[INFO] [1797258921.931335331] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/throttle_command'
+[INFO] [1797258922.000457995] [pid_controller_node]: Loop closed: 0 tail point(s) trimmed, 12 bridge point(s) inserted over a gap of 1.30 m in "straight" mode (bridge curvature 0.00 1/m, tail 0.41 1/m, joint kink 3°). Final path: 398 points.
+[INFO] [1797258922.005579610] [pid_controller_node]: Trajectory loaded from CSV: 398 points (/home/user/.gemini/antigravity/scratch/f1tenth_track5_project/waypoints/smoothed_path.csv)
+[INFO] [1797258950.556547329] [pid_controller_node]: 🏁 Lap 1 completed | time: 28.500 s
+[INFO] [1797258978.806672192] [pid_controller_node]: 🏁 Lap 2 completed | time: 28.250 s  ⭐ best time
+terminate called after throwing an instance of 'rosbag2_storage_plugins::SqliteException'
+  what():  Error when processing SQL statement. SQLite error (5): database is locked
+[INFO] [1797259007.107219327] [pid_controller_node]: 🏁 Lap 3 completed | time: 28.300 s
+[INFO] [1797259037.156913009] [pid_controller_node]: 🏁 Lap 4 completed | time: 30.050 s
+[INFO] [1797259065.706582508] [pid_controller_node]: 🏁 Lap 5 completed | time: 28.550 s
+[INFO] [1797259094.156853709] [pid_controller_node]: 🏁 Lap 6 completed | time: 28.450 s
+[INFO] [1797259122.706521127] [pid_controller_node]: 🏁 Lap 7 completed | time: 28.550 s
+[INFO] [1797259151.056315790] [pid_controller_node]: 🏁 Lap 8 completed | time: 28.350 s
+[INFO] [1797259179.656502576] [pid_controller_node]: 🏁 Lap 9 completed | time: 28.600 s
+[INFO] [1797259208.156333149] [pid_controller_node]: 🏁 Lap 10 completed | time: 28.500 s

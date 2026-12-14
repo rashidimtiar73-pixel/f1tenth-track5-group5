@@ -1,0 +1,92 @@
+Running 2-Car Autonomous Race on Track 5 (Bag: /home/user/.gemini/antigravity/scratch/f1tenth_track5_project/rosbags/track5_2cars_20261215_000626)
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1797260788.150615706] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1797260788.153959865] [rosbag2_storage]: Opened database '/home/user/.gemini/antigravity/scratch/f1tenth_track5_project/rosbags/track5_2cars_20261215_000626/track5_2cars_20261215_000626_0.db3' for READ_WRITE.
+[INFO] [1797260788.165035992] [rosbag2_recorder]: Listening for topics...
+[INFO] [1797260788.165047919] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1797260788.252383217] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1797260788.266464972] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_2/throttle_command'
+[INFO] [1797260788.270092233] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_2/ips'
+[INFO] [1797260788.270857025] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_2/steering_command'
+[INFO] [1797260788.351015030] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_2/imu'
+[INFO] [1797260788.351529111] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/throttle_command'
+[INFO] [1797260788.351883261] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/steering_command'
+[INFO] [1797260788.352243974] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/ips'
+[INFO] [1797260788.352566620] [rosbag2_recorder]: Subscribed to topic '/autodrive/f1tenth_1/imu'
+[INFO] [1797260788.352623655] [rosbag2_recorder]: Recording...
+[CAR 1] [INFO] [1797260787.694303598] [pid_controller_node]: Loop closed: 0 tail point(s) trimmed, 12 bridge point(s) inserted over a gap of 1.30 m in "straight" mode (bridge curvature 0.00 1/m, tail 0.41 1/m, joint kink 3°). Final path: 398 points.
+[CAR 1] [INFO] [1797260787.701189052] [pid_controller_node]: Trajectory loaded from CSV: 398 points (/home/user/.gemini/antigravity/scratch/f1tenth_track5_project/waypoints/smoothed_path.csv)
+[CAR 1] [INFO] [1797260816.202526446] [pid_controller_node]: 🏁 Lap 1 completed | time: 28.450 s
+[CAR 1] [INFO] [1797260844.902786155] [pid_controller_node]: 🏁 Lap 2 completed | time: 28.700 s
+[CAR 1] [INFO] [1797260873.302766218] [pid_controller_node]: 🏁 Lap 3 completed | time: 28.400 s  ⭐ best time
+[CAR 1] [INFO] [1797260901.852248645] [pid_controller_node]: 🏁 Lap 4 completed | time: 28.550 s
+[CAR 1] [INFO] [1797260930.402652469] [pid_controller_node]: 🏁 Lap 5 completed | time: 28.550 s
+[CAR 1] Traceback (most recent call last):
+[CAR 1]   File "/home/user/autodrive_ws/install/f1tenth_pid_controller/lib/python3.10/site-packages/f1tenth_pid_controller/pid_controller_node.py", line 1387, in main
+[CAR 1]     rclpy.spin(node)
+[CAR 1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[CAR 1]     executor.spin_once()
+[CAR 1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+[CAR 1]     self._spin_once_impl(timeout_sec)
+[CAR 1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 801, in _spin_once_impl
+[CAR 1]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[CAR 1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 784, in wait_for_ready_callbacks
+[CAR 1]     return next(self._cb_iter)
+[CAR 1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 685, in _wait_for_ready_callbacks
+[CAR 1]     raise ExternalShutdownException()
+[CAR 1] rclpy.executors.ExternalShutdownException
+[CAR 1] 
+[CAR 1] During handling of the above exception, another exception occurred:
+[CAR 1] 
+[CAR 1] Traceback (most recent call last):
+[CAR 1]   File "/home/user/autodrive_ws/install/f1tenth_pid_controller/lib/f1tenth_pid_controller/pid_controller_node", line 33, in <module>
+[CAR 1]     sys.exit(load_entry_point('f1tenth_pid_controller==1.0.0', 'console_scripts', 'pid_controller_node')())
+[CAR 1]   File "/home/user/autodrive_ws/install/f1tenth_pid_controller/lib/python3.10/site-packages/f1tenth_pid_controller/pid_controller_node.py", line 1392, in main
+[CAR 1]     rclpy.shutdown()
+[CAR 1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+[CAR 1]     _shutdown(context=context)
+[CAR 1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+[CAR 1]     return context.shutdown()
+[CAR 1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+[CAR 1]     self.__context.shutdown()
+[CAR 1] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+[CAR 1] [ros2run]: Process exited with failure 1
+[CAR 2] [INFO] [1797260787.694290536] [pid_controller_car2]: Loop closed: 0 tail point(s) trimmed, 12 bridge point(s) inserted over a gap of 1.30 m in "straight" mode (bridge curvature 0.00 1/m, tail 0.41 1/m, joint kink 3°). Final path: 398 points.
+[CAR 2] [INFO] [1797260787.701217010] [pid_controller_car2]: Trajectory loaded from CSV: 398 points (/home/user/.gemini/antigravity/scratch/f1tenth_track5_project/waypoints/smoothed_path.csv)
+[CAR 2] [INFO] [1797260811.402921368] [pid_controller_car2]: 🏁 Lap 1 completed | time: 23.650 s
+[CAR 2] [INFO] [1797260836.602360353] [pid_controller_car2]: 🏁 Lap 2 completed | time: 25.200 s
+[CAR 2] [INFO] [1797260861.652610856] [pid_controller_car2]: 🏁 Lap 3 completed | time: 25.050 s
+[CAR 2] [INFO] [1797260886.752381129] [pid_controller_car2]: 🏁 Lap 4 completed | time: 25.100 s
+[CAR 2] [INFO] [1797260911.902135166] [pid_controller_car2]: 🏁 Lap 5 completed | time: 25.150 s
+[CAR 2] Traceback (most recent call last):
+[CAR 2]   File "/home/user/autodrive_ws/install/f1tenth_pid_controller/lib/python3.10/site-packages/f1tenth_pid_controller/pid_controller_node.py", line 1387, in main
+[CAR 2]     rclpy.spin(node)
+[CAR 2]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[CAR 2]     executor.spin_once()
+[CAR 2]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+[CAR 2]     self._spin_once_impl(timeout_sec)
+[CAR 2]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 801, in _spin_once_impl
+[CAR 2]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[CAR 2]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 784, in wait_for_ready_callbacks
+[CAR 2]     return next(self._cb_iter)
+[CAR 2]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 685, in _wait_for_ready_callbacks
+[CAR 2]     raise ExternalShutdownException()
+[CAR 2] rclpy.executors.ExternalShutdownException
+[CAR 2] 
+[CAR 2] During handling of the above exception, another exception occurred:
+[CAR 2] 
+[CAR 2] Traceback (most recent call last):
+[CAR 2]   File "/home/user/autodrive_ws/install/f1tenth_pid_controller/lib/f1tenth_pid_controller/pid_controller_node", line 33, in <module>
+[CAR 2]     sys.exit(load_entry_point('f1tenth_pid_controller==1.0.0', 'console_scripts', 'pid_controller_node')())
+[CAR 2]   File "/home/user/autodrive_ws/install/f1tenth_pid_controller/lib/python3.10/site-packages/f1tenth_pid_controller/pid_controller_node.py", line 1392, in main
+[CAR 2]     rclpy.shutdown()
+[CAR 2]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+[CAR 2]     _shutdown(context=context)
+[CAR 2]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+[CAR 2]     return context.shutdown()
+[CAR 2]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+[CAR 2]     self.__context.shutdown()
+[CAR 2] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+[CAR 2] [ros2run]: Process exited with failure 1
+[INFO] [1797260932.270232856] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1797260932.271569844] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1797260932.271627102] [rosbag2_recorder]: Recording stopped
