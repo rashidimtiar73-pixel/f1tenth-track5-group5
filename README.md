@@ -1,5 +1,7 @@
 # F1TENTH Autonomous Racing — Group 5 (`Track5_F1Tenth.fbx`)
 
+> **YouTube Demo Video:** https://youtu.be/21BjtAm-HNg?si=xWXWADBcNthF1RzJ
+
 Complete ROS 2 Humble + AutoDRIVE Simulator implementation, evidence logs, videos, and ROSBags for **Group 5 (`Track5_F1Tenth.fbx`)**, covering:
 1. **Mapping (SLAM + Exact Map-Frame Grid)**
 2. **Global Path Planning (Centering-Weighted Dijkstra)**
