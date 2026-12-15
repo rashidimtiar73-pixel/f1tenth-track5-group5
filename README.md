@@ -37,8 +37,10 @@ Complete ROS 2 Humble + AutoDRIVE Simulator implementation, evidence logs, video
 
 ## 1. Mapping (10 pts)
 - **Exploration (`scripts/slam_explorer.py`):** Reactive Follow-the-Gap + Disparity Extender (`half_w = 0.45 m`, safety bubble `0.48 m`) using a 3-ray minimum filter so thin chicane barrier tips on Track 5 are never blurred. Explored `377.2 m` cleanly and saved `maps/start_pose.json`.
-- **Map Alignment (`maps/`):** Built `Track5_Map.pgm` via `slam_toolbox` (`218 × 359 @ 0.05 m/px`) and a zero-drift `map`-frame occupancy grid `Track5_ExactMap.pgm` (`260 × 400 @ 0.05 m/px`, origin `[-6.5, -10.0, 0]`) directly from ground-truth `map -> f1tenth_1` TF + LiDAR scans, eliminating `~0.3–0.4 m` `slam_map` vs `map` localization drift.
-- **Virtual Loop Barrier (`scripts/make_walled_map.py`):** Added a virtual barrier across the start/finish straight in [`maps/Track5_ExactMap_clean_walled.pgm`](maps/Track5_ExactMap_clean_walled.pgm) so global planning traverses the entire circuit loop.
+- **Crisp Zero-Drift Mapping (`scripts/build_track5_exact_map.py`, `maps/`):** Built `Track5_Map.pgm` via `slam_toolbox` (`218 × 359 @ 0.05 m/px`), `Track5_FullLidarMap.pgm` from the full-circuit LiDAR occupancy buildup, and a razor-sharp zero-drift `map`-frame occupancy grid `Track5_ExactMap.pgm` (`260 × 400 @ 0.05 m/px`, origin `[-6.5, -10.0, 0]`) rasterized cleanly from Track 5 collider geometry and flood-filled — verified with **`0.0000 m` median error** against live LiDAR scans ([`evidence/track5_exact_check.png`](evidence/track5_exact_check.png)).
+- **Virtual Loop Barrier (`scripts/make_walled_map.py`):** Added virtual start/finish and inner C-island planning barriers in [`maps/Track5_ExactMap_clean_walled.pgm`](maps/Track5_ExactMap_clean_walled.pgm) so global planning traverses the entire circuit loop.
+
+![Track 5 Crisp Map & Live LiDAR Verification](evidence/track5_exact_check.png)
 
 ## 2. Global Path Planning (10 pts)
 - **Implementation (`code/global_planner_node.py`):**

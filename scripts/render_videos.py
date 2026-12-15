@@ -169,6 +169,9 @@ def render_mapping(ips, imus, scans):
         plt.tight_layout()
         fig.savefig(os.path.join(tmp, f"frame_{f_i:04d}.png"))
     plt.close(fig)
+    Image.fromarray(grid).save(os.path.join(PROJ, "maps", "Track5_FullLidarMap.pgm"))
+    with open(os.path.join(PROJ, "maps", "Track5_FullLidarMap.yaml"), "w") as f:
+        yaml.safe_dump({"image": "Track5_FullLidarMap.pgm", "mode": "trinary", "resolution": res, "origin": [ox, oy, 0], "negate": 0, "occupied_thresh": 0.65, "free_thresh": 0.25}, f, sort_keys=False)
     encode_frames(tmp, os.path.join(VID_DIR, "01_mapping.mp4"), fps=18)
     shutil.rmtree(tmp)
 
