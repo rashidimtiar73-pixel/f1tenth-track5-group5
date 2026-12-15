@@ -66,7 +66,11 @@ Complete ROS 2 Humble + AutoDRIVE Simulator implementation, evidence logs, video
 ---
 
 ## ROSBags (10 pts)
-- [`rosbags/track5_test1_10laps_20261215_015528/`](rosbags/track5_test1_10laps_20261215_015528/) — `22.7 MiB`, `283.8 s`, `41,240` msgs (full **1-car 10-lap run**, `28.150 s` best, **0 collisions**)
-- [`rosbags/track5_test2_fastest_lap_20261214_234545/`](rosbags/track5_test2_fastest_lap_20261214_234545/) — `11.7 MiB`, `118.7 s`, `20,223` msgs (5 consecutive sub-21.3s laps, fastest **`20.900 s`**)
-- [`rosbags/track5_2cars_10laps_20261215_002230/`](rosbags/track5_2cars_10laps_20261215_002230/) — `10.4 MiB`, `302.0 s`, `82,120` msgs (full **10-lap 2-car simultaneous run**, 0 collisions)
-- [`rosbags/track5_2cars_20261215_000626/`](rosbags/track5_2cars_20261215_000626/) — `4.5 MiB`, `143.8 s`, `36,945` msgs (5-lap 2-car race demo)
+Detailed per-topic message breakdowns and ROS 2 replay commands are documented in [`rosbags/README.md`](rosbags/README.md):
+
+| ROSBag | Duration | Size | Total Msgs | Key Topics Recorded | Result |
+|---|---:|---:|---:|---|---|
+| [`rosbags/track5_test1_10laps_20261215_015528/`](rosbags/track5_test1_10laps_20261215_015528/) | `283.8 s` | `22.7 MiB` | `41,240` | `/lidar` (`2,136`), `/ips`, `/imu`, `/throttle_command`, `/steering_command`, `/tf` | **1-car 10/10 laps**, best **`28.150 s`**, 0 collisions |
+| [`rosbags/track5_test2_fastest_lap_20261214_234545/`](rosbags/track5_test2_fastest_lap_20261214_234545/) | `118.7 s` | `11.7 MiB` | `20,223` | `/lidar` (`1,106`), `/ips`, `/imu`, `/throttle_command`, `/steering_command`, `/tf` | **5/5 laps**, fastest **`20.900 s`**, 0 collisions |
+| [`rosbags/track5_2cars_10laps_20261215_002230/`](rosbags/track5_2cars_10laps_20261215_002230/) | `302.0 s` | `10.4 MiB` | `82,120` | Dual-car (`f1tenth_1` & `f1tenth_2`) `/ips`, `/imu`, `/throttle_command`, `/steering_command`, `/tf` | **2 cars × 10/10 laps**, 0 collisions |
+| [`rosbags/track5_2cars_20261215_000626/`](rosbags/track5_2cars_20261215_000626/) | `143.8 s` | `4.5 MiB` | `36,945` | Dual-car `/ips`, `/imu`, `/throttle_command`, `/steering_command`, `/tf` | **2 cars × 5/5 laps**, `1.951 m` min gap |
