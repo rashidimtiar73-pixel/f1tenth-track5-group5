@@ -1,6 +1,6 @@
 # F1TENTH Autonomous Racing — Group 5 (`Track5_F1Tenth.fbx`)
 
-> **YouTube Demo Video:** https://youtu.be/21BjtAm-HNg?si=xWXWADBcNthF1RzJ
+> **YouTube Demo Video:** https://youtu.be/DQJyYNOOk6M
 
 Complete ROS 2 Humble + AutoDRIVE Simulator implementation, evidence logs, videos, and ROSBags for **Group 5 (`Track5_F1Tenth.fbx`)**, covering:
 1. **Mapping (SLAM + Exact Map-Frame Grid)**
@@ -24,7 +24,7 @@ Complete ROS 2 Humble + AutoDRIVE Simulator implementation, evidence logs, video
 ---
 
 ## Videos (Showing Speed, Every Lap Time, and Fastest Lap)
-- **YouTube Demo Video:** https://youtu.be/21BjtAm-HNg?si=xWXWADBcNthF1RzJ
+- **YouTube Demo Video:** https://youtu.be/DQJyYNOOk6M
 - [`videos/01_mapping.mp4`](videos/01_mapping.mp4) — Progressive LiDAR occupancy mapping and zero-drift `0.05 m/px` Track 5 map
 - [`videos/02_path_planning.mp4`](videos/02_path_planning.mp4) — Euclidean distance transform wall-clearance field and centering-weighted Dijkstra planning
 - [`videos/03_path_smoothing.mp4`](videos/03_path_smoothing.mp4) — Douglas-Peucker simplification + PCHIP spline smoothing and curvature profile comparison
